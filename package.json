@@ -14,7 +14,7 @@
     "lh": "lighthouse http://localhost:8080/index.html --only-categories=performance,accessibility,best-practices,seo --view"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.1",
     "lighthouse": "13.6.0"
   }
 }
